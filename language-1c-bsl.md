@@ -3,6 +3,6 @@
 
 Как использовать предлагаемые файлы
 
-- Visual Studio Code
+- [Visual Studio Code](https://github.com/xDrivenDevelopment/1c-syntax/wiki/Visual-Studio-Code)
 - Atom
 - Sublime Text

@@ -22,3 +22,12 @@
 Для ускорения установки задач, можно в процессе редактирования `*.os` скрипта нажать комбинацию `Ctrl-Shift-B`, появится сообщение: `No task runner configured`
 ![image](https://cloud.githubusercontent.com/assets/12156293/11625166/c9901320-9ce9-11e5-89cb-d1c4a888b902.png)
 выбрать команду `Configure Task Runner` и появившийся текст заменить содержимым файла [tasks.json](https://raw.githubusercontent.com/xDrivenDevelopment/1c-syntax/master/VSCode/%5BPROJECT_DIR%5D/.vscode/tasks.json)
+
+
+Теперь, комбинация `Ctrl-Shift-B` будет выполнять задачу `ONESCRIPT: run`
+
+Запустить задачу можно и через командную панель. Наберите на клавиатуре `F1`, `task` выберите команду `Tasks: Run Task` и выберите задачу из списка `ONESCRIPT: run`
+
+![image](https://cloud.githubusercontent.com/assets/12156293/11625738/45f13030-9cee-11e5-9fe6-953d25c219c3.png)
+
+![image](https://cloud.githubusercontent.com/assets/12156293/11625763/78e3197c-9cee-11e5-801e-5b2be77fd2c5.png)

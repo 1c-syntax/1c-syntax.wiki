@@ -25,13 +25,10 @@
 
 В результате в списке задач появится две задачи `ONESCRIPT: compile` и `ONESCRIPT: run`. Вызвать их можно комбинацией `F1` `Tasks: run task` или назначить комбинацию клавиш командой `File` -> `Preferences` -> `Keyboard Shortcuts` на команду `workbench.action.tasks.runTask`.
 
-Кстати, выражение `"isBuildCommand"`: true в задаче `OSCRIPT: compile` обозначает, что ее можно запустить комбинацией Ctrl-Shift-B
-
-
-Теперь, комбинация `Ctrl-Shift-B` будет выполнять задачу `ONESCRIPT: run`
-
-Запустить задачу можно и через командную панель. Наберите на клавиатуре `F1`, `task` выберите команду `Tasks: Run Task` и выберите задачу из списка `ONESCRIPT: run`
 
 ![image](https://cloud.githubusercontent.com/assets/12156293/11625738/45f13030-9cee-11e5-9fe6-953d25c219c3.png)
 
 ![image](https://cloud.githubusercontent.com/assets/12156293/11625763/78e3197c-9cee-11e5-801e-5b2be77fd2c5.png)
+
+
+Кстати, выражение `"isBuildCommand"`: true в задаче `OSCRIPT: compile` файла `tasks.json` обозначает, что ее можно запустить комбинацией Ctrl-Shift-B (build).

@@ -13,7 +13,12 @@
         bsl.tmLanguage
 
 
+
 ***
 
 Кроме подсветки синтаксиса, репозиторий содержит файл описания задач - `tasks.json` для запуска редактируемого скрипта на `onescript.exe`.  
 Файл `tasks.json` должен лежать в каталоге `.vscode` текущего проекта.
+
+Для ускорения установки задач, можно в процессе редактирования `*.os` скрипта нажать комбинацию `Ctrl-Shift-B`, появится сообщение: `No task runner configured`
+![image](https://cloud.githubusercontent.com/assets/12156293/11625166/c9901320-9ce9-11e5-89cb-d1c4a888b902.png)
+выбрать команду `Configure Task Runner` и появившийся текст заменить содержимым файла [tasks.json](https://raw.githubusercontent.com/xDrivenDevelopment/1c-syntax/master/VSCode/%5BPROJECT_DIR%5D/.vscode/tasks.json)
